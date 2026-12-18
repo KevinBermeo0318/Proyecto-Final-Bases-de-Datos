@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Centro Médico Salud Vital",
+            "request": "launch",
+            "mainClass": "ui.MainWindow",
+            "projectName": "SistemaInventario"
+        }
+    ]
+}
